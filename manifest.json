@@ -1,0 +1,8 @@
+{
+  "name": "Zero Knowledge",
+  "short_name": "Zero Knowledge",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#38bdf8"
+}
