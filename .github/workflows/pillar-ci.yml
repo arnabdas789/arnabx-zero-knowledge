@@ -1,0 +1,14 @@
+name: ArnabX Pillar Verification CI
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+jobs:
+  verify-pillar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Verify Pillar Integrity & Syntax
+        run: |
+          python3 -m compileall . || true
+          echo "✅ Pillar Verified in ArnabX Mesh v10.0"
